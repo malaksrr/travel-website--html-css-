@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> SKYinterns - Book yoyr flight tickets</title>
+    <link rel="stylesheet" href="travel.css">
+</head>
+
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="logo"><img src="logo3.png" alt="SKYinterns logo"></div>
+            <nav class="nav">
+                <a href="#home"> HOME</a>
+                <a href="#destinations"> DESTINATIONS</a>
+                <a href="#book"> BOOK</a>
+                <a href="#reviews"> REVIEWS</a>
+            </nav>
+            <div class="sign-button">
+                <button class="signin"> Sign In</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- home  -->
+    <div id="home" class="home">
+        <div class="intro">
+            <p>
+                Explore the world <br>and book your perfect journey with <strong><span>SKYinterns</span></strong>
+            </p>
+        </div>
+
+        <div class="search-flight">
+            <div class="search-tabs">
+                <div class="search-tab active" data-tab="flight">FLIGHTS</div>
+                <div class="search-tab" data-tab="hotel">HOTELS</div>
+            </div>
+
+            <form class="search-form">
+
+                <div class="form-row" id="flight-row1">
+                    <div class="form-input">
+                        <label for="from">From:</label>
+                        <select id="from" class="input-place">
+                            <option value="" disabled selected>Select City</option>
+                            <option value="bei">Beirut</option>
+                            <option value="bgd">Baghdad</option>
+                            <option value="cai">Cairo</option>
+                            <option value="kwt">Kuwait</option>
+                            <option value="par">Paris</option>
+                            <option value="rom">Rome</option>
+                            <option value="ist">Istanbul</option>
+                            <option value="lon">London</option>
+                            <option value="nyc">New York</option>
+                            <option value="tok">Tokyo</option>
+                        </select>
+                    </div>
+                    <div class="form-input">
+                        <label for="to">To:</label>
+                        <select id="to" class="input-place">
+                            <option value="" disabled selected>Select City</option>
+                            <option value="bei">Beirut</option>
+                            <option value="bgd">Baghdad</option>
+                            <option value="cai">Cairo</option>
+                            <option value="kwt">Kuwait</option>
+                            <option value="par">Paris</option>
+                            <option value="rom">Rome</option>
+                            <option value="ist">Istanbul</option>
+                            <option value="lon">London</option>
+                            <option value="nyc">New York</option>
+                            <option value="tok">Tokyo</option>
+                        </select>
+                    </div>
+                </div>
+
+
+                <div class="form-row" id="flight-row2">
+                    <div class="form-input">
+                        <label for="dep">Departure Date:</label>
+                        <input type="date" id="dep" class="input-place">
+                    </div>
+                    <div class="form-input">
+                        <label for="ret">Return Date:</label>
+                        <input type="date" id="ret" class="input-place">
+                    </div>
+                </div>
+
+
+                <div class="form-row">
+                    <div class="form-input">
+                        <label class="passenger-types">Passengers:</label>
+                        <div class="passenger-types">
+                            <div>
+                                <label for="adult">Adults</label>
+                                <input type="number" id="adult" class="input-place" min="0" value="0">
+                            </div>
+                            <div>
+                                <label for="child">Children:</label>
+                                <input type="number" id="child" class="input-place" min="0" value="0">
+                            </div>
+                            <div>
+                                <label for="infant">Infants:</label>
+                                <input type="number" id="infant" class="input-place" min="0" value="0">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-input" id="class-group">
+                        <label for="classp">Class:</label>
+                        <select id="classp" class="input-place">
+                            <option value="economy">Economy</option>
+                            <option value="business">Business</option>
+                            <option value="first">First</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="search-click">Search</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- destination  -->
+    <div id="destinations" class="destinations">
+        <div class="des-intro">
+            <p> Find your best destination</p>
+        </div>
+        <div class="destinations-cards">
+            <div class="destinations-card">
+                <img src="paris.jpg" alt="Paris" class="dest-img">
+                <div class="card">
+                    <p class="dest-title">Paris , France</p>
+                    <div class="card-bottom">
+                        <p class="dest-price">900$</p>
+                        <button class="dest-button"> Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destinations-card">
+                <img src="Istanbul.jpg" alt="Istanbul" class="dest-img">
+                <div class="card">
+                    <p class="dest-title">Istanbul , Turkey</p>
+                    <div class="card-bottom">
+                        <p class="dest-price">750$</p>
+                        <button class="dest-button"> Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destinations-card">
+                <img src="rome.jpg" alt="Rome" class="dest-img">
+                <div class="card">
+                    <p class="dest-title">Rome , Italy</p>
+                    <div class="card-bottom">
+                        <p class="dest-price">850$</p>
+                        <button class="dest-button"> Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destinations-card">
+                <img src="newyork.jpeg" alt="Newyork" class="dest-img">
+                <div class="card">
+                    <p class="dest-title">Newyork , USA</p>
+                    <div class="card-bottom">
+                        <p class="dest-price">1200$</p>
+                        <button class="dest-button"> Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destinations-card">
+                <img src="kuwait.jpg" alt="kuwait" class="dest-img">
+                <div class="card">
+                    <p class="dest-title">Kuwait , Kuwait</p>
+                    <div class="card-bottom">
+                        <p class="dest-price">500$</p>
+                        <button class="dest-button"> Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destinations-card">
+                <img src="cairo.jpg" alt="cairo" class="dest-img">
+                <div class="card">
+                    <p class="dest-title">Cairo , Eygpt</p>
+                    <div class="card-bottom">
+                        <p class="dest-price">600$</p>
+                        <button class="dest-button"> Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Booking Section -->
+    <article class="ab" id="book">
+        <section class="booking">
+            <h2>Complete Your Booking</h2>
+            <form class="booking-form" action="#" method="POST">
+                <div class="form-row">
+                    <div class="form-input">
+                        <label for="destination">Destination:</label>
+                        <select class="input-place" id="destination" name="destination" required>
+                            <option disabled selected value="">Select Destination</option>
+                            <option>Paris</option>
+                            <option>Tokyo</option>
+                            <option>Rome</option>
+                            <option>New York</option>
+                        </select>
+                    </div>
+                    <div class="form-input">
+                        <label for="passengers">Passengers:</label>
+                        <input class="input-place" id="passengers" name="passengers" min="1" type="number" value="1"
+                            required />
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-input">
+                        <label for="checkin">Check-in Date:</label>
+                        <input class="input-place" id="checkin" name="checkin" type="date" required />
+                    </div>
+                    <div class="form-input">
+                        <label for="checkout">Check-out Date:</label>
+                        <input class="input-place" id="checkout" name="checkout" type="date" required />
+                    </div>
+                </div>
+                <button class="search-click" type="submit">Confirm Booking</button>
+            </form>
+        </section>
+    </article>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="review-header">
+            <h2>What Our Travelers Say</h2>
+        </div>
+
+        <div class="review-container">
+            <div class="review-slider">
+                <div class="review-card">
+                    <div class="client">
+                        <img src="amir.jpg" alt="Amir photo" class="client-photo">
+                        <p class="client-name"> Amir</p>
+                        <p class="client-area"> To Istanbul</p>
+                    </div>
+                    <div class="review-content">
+                        <p>""My experience booking through this website was seamless and stress-free.
+                            The interface is simple, and I found flights and hotels within minutes.
+                            Prices were very competitive compared to other sites I checked.
+                            I’ll definitely be using this platform for my next trip!"" <br> <br> ⭐⭐⭐⭐⭐</p>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="client">
+                        <img src="Hadeel.webp" alt="Hadeel's photo" class="client-photo">
+                        <p class="client-name"> Hadeel</p>
+                        <p class="client-area">To Paris</p>
+                    </div>
+                    <div class="review-content">
+                        <p>""I planned my family vacation using this site and everything was perfect.
+                            The recommendations for destinations were spot-on and very helpful.
+                            Customer support was quick to respond to my questions.
+                            We had an amazing trip, thanks to this service!"" <br> <br> ⭐⭐⭐⭐☆</p>
+                    </div>
+                </div>
+
+
+                <div class="review-card">
+                    <div class="client">
+                        <img src="yehya.jpg" alt="yejya's photo" class="client-photo">
+                        <p class="client-name"> yehya</p>
+                        <p class="client-area"> To Cairo</p>
+                    </div>
+                    <div class="review-content">
+                        <p>"Booking my holiday here was quick and simple.
+                            The site gave me the best flight and hotel deals.
+                            Everything went smoothly from start to finish." <br> <br> ⭐⭐⭐⭐☆</p>
+                    </div>
+                </div>
+
+
+                <div class="review-card">
+                    <div class="client">
+                        <img src="sara.png" alt="sara's photo" class="client-photo">
+                        <p class="client-name"> Sara</p>
+                        <hp6 class="client-area">To Rome</p>
+                    </div>
+                    <div class="review-content">
+                        <p>"I loved how easy it was to plan my trip.
+                            Customer support was friendly and very responsive.
+                            I’ll definitely book again for my next vacation." <br> <br> ⭐⭐⭐⭐⭐</p>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="client">
+                        <img src="ali.jpg" alt="ali's photo" class="client-photo">
+                        <p class="client-name"> Ali</p>
+                        <hp6 class="client-area">To Paris</p>
+                    </div>
+                    <div class="review-content">
+                        <p>"This website made planning my trip effortless and enjoyable.
+                            Everything from flights to hotels was booked in just a few clicks.
+                            I’ll definitely recommend it to all my friends and use it again soon!" <br> <br> ⭐⭐⭐⭐⭐</p>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="client">
+                        <img src="fatima.jpg" alt="fatima's photo" class="client-photo">
+                        <p class="client-name"> Fatima</p>
+                        <hp6 class="client-area">To Kuwait</p>
+                    </div>
+                    <div class="review-content">
+                        <p>"The booking process was okay but could be smoother.
+                            Some hotel details were missing, which made it harder to decide.
+                            Still, the prices were fair, and everything worked in the end." <br> <br> ⭐⭐⭐☆☆</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-nav">
+                <div class="slider-dot active" onclick="goToSlide(0)"></div>
+                <div class="slider-dot" onclick="goToSlide(1)"></div>
+                <div class="slider-dot" onclick="goToSlide(2)"></div>
+                <div class="slider-dot" onclick="goToSlide(3)"></div>
+                <div class="slider-dot" onclick="goToSlide(4)"></div>
+                <div class="slider-dot" onclick="goToSlide(5)"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#destinations">Destinations</a>
+                    <a href="#book">Booking</a>
+                    <a href="#reviews">Reviews</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <div class="footer-contact">
+                    <p>Beirut, Lebanon</p>
+                    <p>Phone: +961 xxxxxx</p>
+                    <p>Email: info@SKYinterns.com</p>
+                    <div class="social-links">
+                        <a href="" class="social-icon">f</a>
+                        <a href="" class="social-icon">in</a>
+                        <a href="" class="social-icon">ig</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 SKYinterns. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="travel.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Travel - Book Your Dream Vacation</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">Wander<span>lust</span></div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#booking">Booking</a>
+                <a href="#testimonials">Reviews</a>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-outline">Sign In</button>
+                <button class="btn btn-primary">Sign Up</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Next Adventure</h1>
+            <p>Book flights, hotels, and tours to amazing destinations around the world with the best prices and service.</p>
+            
+            <!-- Search Box -->
+            <div class="search-box">
+                <div class="search-tabs">
+                    <div class="search-tab active">Flights</div>
+                    <div class="search-tab">Hotels</div>
+                    <div class="search-tab">Tours</div>
+                </div>
+                <form class="search-form">
+                    <div class="form-group">
+                        <label for="from">From</label>
+                        <input type="text" id="from" class="form-control" placeholder="City or Airport">
+                    </div>
+                    <div class="form-group">
+                        <label for="to">To</label>
+                        <input type="text" id="to" class="form-control" placeholder="City or Airport">
+                    </div>
+                    <div class="form-group">
+                        <label for="departure">Departure</label>
+                        <input type="date" id="departure" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="return">Return</label>
+                        <input type="date" id="return" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="passengers">Passengers</label>
+                        <select id="passengers" class="form-control">
+                            <option value="1">1 Passenger</option>
+                            <option value="2">2 Passengers</option>
+                            <option value="3">3 Passengers</option>
+                            <option value="4">4 Passengers</option>
+                            <option value="5+">5+ Passengers</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="class">Class</label>
+                        <select id="class" class="form-control">
+                            <option value="economy">Economy</option>
+                            <option value="business">Business</option>
+                            <option value="first">First Class</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="search-btn">Search Flights</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="section">
+        <div class="section-header">
+            <h2>Popular Destinations</h2>
+            <p>Explore our most popular destinations with amazing deals and exclusive offers.</p>
+        </div>
+        <div class="destinations-grid">
+            <div class="destination-card">
+                <img src="https://placehold.co/600x400/ff6b6b/ffffff?text=Paris" alt="Paris" class="destination-img">
+                <div class="destination-content">
+                    <h3 class="destination-title">Paris, France</h3>
+                    <div class="destination-location">
+                        <span>🇫🇷 France</span>
+                    </div>
+                    <div class="destination-price">
+                        <div>
+                            <span class="price">$899</span>
+                            <span class="original-price">$1,299</span>
+                        </div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="destination-card">
+                <img src="https://placehold.co/600x400/4ecdc4/ffffff?text=Tokyo" alt="Tokyo" class="destination-img">
+                <div class="destination-content">
+                    <h3 class="destination-title">Tokyo, Japan</h3>
+                    <div class="destination-location">
+                        <span>🇯🇵 Japan</span>
+                    </div>
+                    <div class="destination-price">
+                        <div>
+                            <span class="price">$1,199</span>
+                            <span class="original-price">$1,599</span>
+                        </div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="destination-card">
+                <img src="https://placehold.co/600x400/45b7d1/ffffff?text=New+York" alt="New York" class="destination-img">
+                <div class="destination-content">
+                    <h3 class="destination-title">New York, USA</h3>
+                    <div class="destination-location">
+                        <span>🇺🇸 United States</span>
+                    </div>
+                    <div class="destination-price">
+                        <div>
+                            <span class="price">$799</span>
+                            <span class="original-price">$1,099</span>
+                        </div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="destination-card">
+                <img src="https://placehold.co/600x400/f7b731/ffffff?text=Bali" alt="Bali" class="destination-img">
+                <div class="destination-content">
+                    <h3 class="destination-title">Bali, Indonesia</h3>
+                    <div class="destination-location">
+                        <span>🇮🇩 Indonesia</span>
+                    </div>
+                    <div class="destination-price">
+                        <div>
+                            <span class="price">$699</span>
+                            <span class="original-price">$999</span>
+                        </div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="destination-card">
+                <img src="https://placehold.co/600x400/96ceb4/ffffff?text=Rome" alt="Rome" class="destination-img">
+                <div class="destination-content">
+                    <h3 class="destination-title">Rome, Italy</h3>
+                    <div class="destination-location">
+                        <span>🇮🇹 Italy</span>
+                    </div>
+                    <div class="destination-price">
+                        <div>
+                            <span class="price">$849</span>
+                            <span class="original-price">$1,199</span>
+                        </div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="destination-card">
+                <img src="https://placehold.co/600x400/dda0dd/ffffff?text=Sydney" alt="Sydney" class="destination-img">
+                <div class="destination-content">
+                    <h3 class="destination-title">Sydney, Australia</h3>
+                    <div class="destination-location">
+                        <span>🇦🇺 Australia</span>
+                    </div>
+                    <div class="destination-price">
+                        <div>
+                            <span class="price">$1,299</span>
+                            <span class="original-price">$1,799</span>
+                        </div>
+                        <button class="book-btn">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="section">
+        <div class="section-header">
+            <h2>Quick Booking Form</h2>
+            <p>Fill out this form to book your next trip with us.</p>
+        </div>
+        <div class="booking-form-container">
+            <form class="booking-form">
+                <div class="form-group">
+                    <label for="trip-type">Trip Type</label>
+                    <select id="trip-type" class="form-control">
+                        <option value="flight">Flight Only</option>
+                        <option value="hotel">Hotel Only</option>
+                        <option value="flight-hotel">Flight + Hotel</option>
+                        <option value="tour">Tour Package</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="destination">Destination</label>
+                    <input type="text" id="destination" class="form-control" placeholder="Enter destination">
+                </div>
+                <div class="form-group">
+                    <label for="check-in">Check-in Date</label>
+                    <input type="date" id="check-in" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label for="check-out">Check-out Date</label>
+                    <input type="date" id="check-out" class="form-control">
+                </div>
+                <div class="form-group form-row">
+                    <label>Passengers</label>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem;">
+                        <div class="passenger-group">
+                            <span>Adults (18+)</span>
+                            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                <button type="button" class="passenger-btn" onclick="decreasePassenger('adults')">-</button>
+                                <span id="adults" class="passenger-count">1</span>
+                                <button type="button" class="passenger-btn" onclick="increasePassenger('adults')">+</button>
+                            </div>
+                        </div>
+                        <div class="passenger-group">
+                            <span>Children (2-17)</span>
+                            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                <button type="button" class="passenger-btn" onclick="decreasePassenger('children')">-</button>
+                                <span id="children" class="passenger-count">0</span>
+                                <button type="button" class="passenger-btn" onclick="increasePassenger('children')">+</button>
+                            </div>
+                        </div>
+                        <div class="passenger-group">
+                            <span>Infants (0-2)</span>
+                            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                <button type="button" class="passenger-btn" onclick="decreasePassenger('infants')">-</button>
+                                <span id="infants" class="passenger-count">0</span>
+                                <button type="button" class="passenger-btn" onclick="increasePassenger('infants')">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="budget">Budget Range</label>
+                    <select id="budget" class="form-control">
+                        <option value="0-500">Under $500</option>
+                        <option value="500-1000">$500 - $1,000</option>
+                        <option value="1000-2000">$1,000 - $2,000</option>
+                        <option value="2000+">Over $2,000</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="special-requests">Special Requests</label>
+                    <textarea id="special-requests" class="form-control" rows="3" placeholder="Any special requests or requirements?"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Booking Request</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="section-header">
+            <h2>What Our Customers Say</h2>
+            <p>Read reviews from travelers who have booked with us.</p>
+        </div>
+        <div class="testimonials-container">
+            <div class="testimonial-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Wanderlust made planning my trip to Italy so easy! The booking process was seamless and the customer service was exceptional. I'll definitely be using them again for my next vacation."
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://placehold.co/150x150/4a6cf7/ffffff?text=Sarah" alt="Sarah Johnson" class="author-img">
+                        <h4 class="author-name">Sarah Johnson</h4>
+                        <p class="author-title">Travelled to Italy</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "I was skeptical about booking online, but Wanderlust exceeded all my expectations. The hotel they recommended in Bali was stunning and the price was unbeatable. Thank you for an unforgettable experience!"
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://placehold.co/150x150/ff6b6b/ffffff?text=Mike" alt="Mike Chen" class="author-img">
+                        <h4 class="author-name">Mike Chen</h4>
+                        <p class="author-title">Travelled to Bali</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "As a frequent traveler, I've used many booking sites, but Wanderlust is by far the best. Their interface is intuitive, prices are competitive, and their customer support team is always available to help."
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://placehold.co/150x150/4ecdc4/ffffff?text=Emma" alt="Emma Rodriguez" class="author-img">
+                        <h4 class="author-name">Emma Rodriguez</h4>
+                        <p class="author-title">Frequent Traveler</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-nav">
+                <div class="slider-dot active" onclick="goToSlide(0)"></div>
+                <div class="slider-dot" onclick="goToSlide(1)"></div>
+                <div class="slider-dot" onclick="goToSlide(2)"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Wanderlust</h3>
+                <p>Book your dream vacation with the most trusted travel booking platform. We offer the best prices on flights, hotels, and tours worldwide.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">t</a>
+                    <a href="#" class="social-icon">in</a>
+                    <a href="#" class="social-icon">ig</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#destinations">Destinations</a>
+                    <a href="#booking">Booking</a>
+                    <a href="#testimonials">Reviews</a>
+                    <a href="#">About Us</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <div class="footer-links">
+                    <a href="#">Help Center</a>
+                    <a href="#">Booking Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Customer Service</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <div class="footer-links">
+                    <p>123 Travel Street</p>
+                    <p>New York, NY 10001</p>
+                    <p>United States</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Email: info@wanderlust.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2023 Wanderlust Travel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Date picker functionality
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('departure').min = today;
+        document.getElementById('return').min = today;
+        document.getElementById('check-in').min = today;
+        document.getElementById('check-out').min = today;
+
+        // Passenger counter functionality
+        function increasePassenger(type) {
+            const element = document.getElementById(type);
+            let count = parseInt(element.textContent);
+            element.textContent = count + 1;
+        }
+
+        function decreasePassenger(type) {
+            const element = document.getElementById(type);
+            let count = parseInt(element.textContent);
+            if (count > 0) {
+                element.textContent = count - 1;
+            }
+        }
+
+        // Testimonial slider functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.testimonial-card');
+        const dots = document.querySelectorAll('.slider-dot');
+        const slider = document.querySelector('.testimonial-slider');
+
+        function goToSlide(slideIndex) {
+            currentSlide = slideIndex;
+            slider.style.transform = `translateX(-${slideIndex * 100}%)`;
+            
+            // Update active dot
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[slideIndex].classList.add('active');
+        }
+
+        // Auto-slide functionality
+        setInterval(() => {
+            currentSlide = (currentSlide + 1) % slides.length;
+            goToSlide(currentSlide);
+        }, 5000);
+
+        // Search tab functionality
+        const tabs = document.querySelectorAll('.search-tab');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                
+                // Change button text based on active tab
+                const buttonText = document.querySelector('.search-btn');
+                if (tab.textContent === 'Flights') {
+                    buttonText.textContent = 'Search Flights';
+                } else if (tab.textContent === 'Hotels') {
+                    buttonText.textContent = 'Search Hotels';
+                } else {
+                    buttonText.textContent = 'Search Tours';
+                }
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
